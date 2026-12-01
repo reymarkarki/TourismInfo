@@ -255,12 +255,12 @@ const SPOTS = [
         shortDesc: 'a falls with a coldest water',
         fullDesc: `Mandala Falls is a hidden 3-meter waterfall located in Antonio's Nature Park, Doña Remedios Trinidad, Bulacan, offering a serene nature escape with a small entry fee.`,
         location: 'Barangay Camachile, Doña Remedios Trinidad, Bulacan',
-        entranceFee: '₱50 per person',
+        entranceFee: '₱60 per person',
         parkingFee: '₱20 motor',
         hours: '24hours operation weekends',
         activities: ['Swimming', 'Photography', 'Trekking', 'Camping'],
         howToGetThere: 'Register at the Camachile barangay hall, then a short guided trek to the falls.',
-        tourguide: '₱300 per group',
+        tourguide: '₱60 per head',
         facebook: 'https://www.facebook.com/mandalawaterfallsdrt/',
         distanceFromTownCenter: '~5.6 km from the Municipal Hall',
         coordinates: null,
@@ -638,6 +638,7 @@ const CIRCUIT_START = {
     mapQuery: 'Municipal Hall, Pulong Sampalok, Doña Remedios Trinidad, Bulacan'
 };
 
+//ciruits
 const CIRCUITS = [
     {
         id: 'cave-highlands',
@@ -650,7 +651,7 @@ const CIRCUITS = [
             { type: 'spot', id: 'simbahang-bato' },
             { type: 'spot', id: 'talon-pari' },
             { type: 'spot', id: 'mt.lawad' },
-             { type: 'spot', id: 'kabayunan' },
+            { type: 'spot', id: 'kabayunan' },
         ],
         expectations: 'A full day looping from the town center into Bayabas for the cave, then east into Kalawakan for a falls stop, a viewdeck, and a forest peak. Expect a mix of easy walks and a longer guided hike on the last stretch.',
         whatToBring: [
@@ -661,8 +662,8 @@ const CIRCUITS = [
             'Water and trail snacks'
         ],
         whereToSleep: [
-            'Kabayunan View Deck — overnight camping, ₱100',
-            'Kalinaw Campsite, Kalawakan — tents, reserve at the barangay hall'
+            'Kabayunan View Deck - overnight camping, ₱100',
+            'Kalinaw Campsite, Kalawakan - tents, reserve at the barangay hall'
         ],
         whyChoose: 'For visitors who want one circuit that covers a cave, a waterfall, a viewpoint, and a mountain peak without backtracking to the town center between stops.',
     },
@@ -683,10 +684,10 @@ const CIRCUITS = [
             'Cash for entrance & guide fees',
             'Swimwear and a dry bag',
             'Trekking shoes for Mount Secret',
-            'Sun protection — most of the day is outdoors'
+            'Sun protection'
         ],
         whereToSleep: [
-            `Antonio's "Mandala" Nature Park — camping allowed in designated areas`
+            `Antonio's "Mandala" Nature Park - camping allowed in designated areas`
         ],
         whyChoose: 'For visitors who want falls, swimming, and a mountain viewpoint in one barangay, with less travel time between stops than the cave circuit.'
     }
